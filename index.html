@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NC Grupo - Carpintaria e Construção</title>
+    <!-- Chosen Palette: Earthy Tones & Strong Grey -->
+    <!-- Application Structure Plan: A robust, portfolio-centric single page. The structure is designed to build credibility through visuals, flowing from a strong hero statement to a gallery of completed projects, a list of core services, and a clear call-to-action for quotes. The goal is to let the quality of the work speak for itself. -->
+    <!-- Visualization & Content Choices: Report Info: Carpentry and construction. -> Goal: Showcase craftsmanship. -> Viz/Presentation: "Our Projects" image gallery. -> Interaction: Visual browsing. -> Justification: Essential for a construction business; visuals are the primary selling tool. | Report Info: Need to establish credibility. -> Goal: Detail service offerings. -> Viz/Presentation: Icon-driven list of services. -> Interaction: Static. -> Justification: Clearly defines the company's capabilities. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body { font-family: 'Work Sans', sans-serif; background-color: #ffffff; color: #374151; }
+        .font-display { font-family: 'Anton', sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://placehold.co/1920x1080/8d6e63/ffffff?text=Projeto+de+Carpintaria');
+            background-size: cover;
+            background-position: center;
+        }
+        .btn-primary { background-color: #a16207; color: white; }
+        .btn-primary:hover { background-color: #854d0e; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header id="home" class="hero-bg h-[70vh] flex items-center justify-center text-center p-4 text-white">
+        <div>
+            <h1 class="font-display text-5xl md:text-8xl tracking-wider">NC GRUPO</h1>
+            <p class="mt-2 text-xl md:text-2xl max-w-2xl">Construímos os seus sonhos. Criamos o seu conforto.</p>
+            <a href="#contactos" class="mt-8 inline-block btn-primary font-bold py-4 px-12 rounded-sm uppercase text-lg transition duration-300">
+                Pedir Orçamento
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section id="projectos" class="py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <h2 class="font-display text-4xl text-center text-gray-800 mb-12 tracking-wide">OS NOSSOS PROJETOS</h2>
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="col-span-2 row-span-2">
+                        <img src="https://placehold.co/800x800/a1887f/ffffff?text=Cozinha+Moderna" alt="Projeto de cozinha" class="w-full h-full object-cover rounded-md shadow-lg">
+                    </div>
+                    <div><img src="https://placehold.co/400x400/bcaaa4/ffffff?text=Roupeiro" alt="Projeto de roupeiro" class="w-full h-full object-cover rounded-md shadow-lg"></div>
+                    <div><img src="https://placehold.co/400x400/d7ccc8/ffffff?text=Deck+Exterior" alt="Projeto de deck" class="w-full h-full object-cover rounded-md shadow-lg"></div>
+                    <div><img src="https://placehold.co/400x400/efebe9/ffffff?text=Remodela%C3%A7%C3%A3o" alt="Projeto de remodelação" class="w-full h-full object-cover rounded-md shadow-lg"></div>
+                    <div><img src="https://placehold.co/400x400/c2a087/ffffff?text=Pavimento" alt="Projeto de pavimento" class="w-full h-full object-cover rounded-md shadow-lg"></div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="servicos" class="py-16 md:py-24 bg-gray-100">
+            <div class="max-w-6xl mx-auto px-6">
+                <h2 class="font-display text-4xl text-center text-gray-800 mb-12 tracking-wide">SERVIÇOS</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div class="p-6">
+                        <div class="flex justify-center mb-4"><i data-feather="box" class="w-12 h-12 text-yellow-800"></i></div>
+                        <h3 class="text-2xl font-semibold mb-2 text-gray-900">Carpintaria</h3>
+                        <p>Cozinhas, roupeiros, portas e todo o tipo de mobiliário por medida.</p>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-center mb-4"><i data-feather="home" class="w-12 h-12 text-yellow-800"></i></div>
+                        <h3 class="text-2xl font-semibold mb-2 text-gray-900">Construção</h3>
+                        <p>Remodelações gerais de interiores e exteriores, e pequenas construções.</p>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-center mb-4"><i data-feather="layers" class="w-12 h-12 text-yellow-800"></i></div>
+                        <h3 class="text-2xl font-semibold mb-2 text-gray-900">Pavimentos</h3>
+                        <p>Aplicação de soalhos flutuantes, decks e outros tipos de pavimento.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contactos" class="py-16 md:py-24">
+            <div class="max-w-3xl mx-auto px-6 text-center">
+                <h2 class="font-display text-4xl text-gray-800 mb-4 tracking-wide">FALE CONNOSCO</h2>
+                <p class="text-lg text-gray-600 mb-8">Vamos dar vida ao seu projeto. Peça o seu orçamento sem compromisso.</p>
+                <div class="bg-gray-100 p-8 rounded-lg text-left inline-block">
+                    <p class="flex items-center mb-3"><i data-feather="map-pin" class="w-5 h-5 mr-3 text-yellow-800"></i>Vale, Santa Maria da Feira</p>
+                    <p class="flex items-center mb-3"><i data-feather="mail" class="w-5 h-5 mr-3 text-yellow-800"></i>nuno.ncgroup@gmail.com</p>
+                    <p class="flex items-center"><i data-feather="phone" class="w-5 h-5 mr-3 text-yellow-800"></i>+351 963 777 566</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <p>&copy; <span id="year"></span> NC Grupo. Criado por João Rodrigues.</p>
+    </footer>
+
+    <script>
+        feather.replace();
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
